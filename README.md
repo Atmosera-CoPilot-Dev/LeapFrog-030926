@@ -1,4 +1,4 @@
-# GitHub Copilot Developer Training
+# GitHub Copilot Developer Training for LeapFrog 
 
 Andrew Scoppa
 
